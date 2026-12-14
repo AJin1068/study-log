@@ -34,7 +34,7 @@
 |------|-----------|--------|
 | 강의 | `courses/{platform}/{course-slug}/` | `courses/_templates/course-README.md` |
 | 회차 | `courses/{platform}/{course-slug}/lectures/{NN}-{topic}/` | `courses/_templates/lecture-README.md` |
-| 책 | `books/{book-slug}/` | `books/_templates/book-README.md` |
+| 책 | `books/{book-slug}/` (README 없이 폴더만) | 없음 |
 | 장 | `books/{book-slug}/{NN}-{chapter-topic}/` | `books/_templates/chapter-README.md` |
 | 논문 | `papers/{year}-{short-title}/` | `papers/_templates/paper-README.md` |
 
@@ -78,7 +78,7 @@ uv를 쓰지 않으면 1번과 3번을 `python -m venv .venv`와 `pip install -r
 
 | 책 | 저자 | 상태 |
 |----|------|------|
-| (아직 없음) | | |
+| [핸즈온 LLM](books/hands-on-llm/) | Jay Alammar, Maarten Grootendorst | 🟡 |
 
 ### 논문
 
