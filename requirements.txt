@@ -1,17 +1,24 @@
-# Part 1 RAG 실습에 필요한 것
+# Shared packages for the whole repo.
+# Add item-specific packages in that item's own requirements.txt when they conflict.
+
+# LangChain / LangGraph RAG
 langchain
 langchain-openai
 langchain-community
 langchain-text-splitters
 langgraph
-pypdf
-chromadb
 langchain-chroma
-python-dotenv
+chromadb
+pypdf
 langsmith
+
+# Utilities
+python-dotenv
+
+# Jupyter
 jupyter
 ipykernel
 
-# Part 2 이후 필요해지면 주석(#)을 지우고 다시 설치하세요
+# Uncomment when needed
 # openai-agents
 # exa-py

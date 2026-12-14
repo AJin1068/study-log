@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git ls-files*)",
+      "Bash(python -m venv*)",
+      "Bash(pip install -r requirements.txt)",
+      "Bash(jupyter notebook*)",
+      "Bash(jupyter nbconvert*)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Bash(git add .env*)",
+      "Bash(git commit*.env*)"
+    ]
+  }
+}
